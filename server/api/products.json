@@ -1,0 +1,26 @@
+[
+        {
+            "image": "phone.png",
+            "productname": "Smartphone X10",
+            "image_url": "https://example.com/images/phone.png",
+            "description": "A high-end smartphone with excellent camera quality."
+        },
+        {
+            "image": "laptop.png",
+            "productname": "UltraBook Pro",
+            "image_url": "https://example.com/images/laptop.png",
+            "description": "A sleek ultrabook with long battery life and fast performance."
+        },
+        {
+            "image": "vacuum.png",
+            "productname": "Vacuum Max 2000",
+            "image_url": "https://example.com/images/vacuum.png",
+            "description": "Powerful vacuum cleaner with HEPA filtration."
+        },
+        {
+            "image": "microwave.png",
+            "productname": "QuickHeat Microwave",
+            "image_url": "https://example.com/images/microwave.png",
+            "description": "Compact microwave with smart heating technology."
+        }
+]
